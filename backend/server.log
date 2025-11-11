@@ -1,0 +1,613 @@
+2025-10-30 13:43:22,403 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-10-30 13:43:22,441 - db_helper - INFO - Database connection closed
+2025-10-30 13:45:03,728 - db_helper - INFO - fetch_all_record called
+2025-10-30 13:45:03,763 - db_helper - INFO - Database connection closed
+2025-10-30 13:54:01,796 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-30 13:54:01,827 - db_helper - INFO - Database connection closed
+2025-10-30 13:54:46,861 - db_helper - INFO - delete_expenses_for_date called with 2025-10-30
+2025-10-30 13:54:46,879 - db_helper - INFO - Database connection closed
+2025-10-30 13:54:46,879 - db_helper - INFO - insert_expenses_for_date called with 2025-10-30
+2025-10-30 13:54:46,895 - db_helper - INFO - Database connection closed
+2025-10-30 17:15:58,339 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-22
+2025-10-30 17:15:58,381 - db_helper - INFO - Database connection closed
+2025-10-30 17:16:11,231 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-30 17:16:11,239 - db_helper - INFO - Database connection closed
+2025-10-31 10:17:50,842 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:17:50,878 - db_helper - INFO - Database connection closed
+2025-10-31 10:18:22,137 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-31
+2025-10-31 10:18:22,142 - db_helper - INFO - Database connection closed
+2025-10-31 10:25:35,457 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-31
+2025-10-31 10:25:35,472 - db_helper - INFO - Database connection closed
+2025-10-31 10:27:44,397 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-31
+2025-10-31 10:27:44,404 - db_helper - INFO - Database connection closed
+2025-10-31 10:28:58,180 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-31
+2025-10-31 10:28:58,191 - db_helper - INFO - Database connection closed
+2025-10-31 10:29:50,269 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:29:50,292 - db_helper - INFO - Database connection closed
+2025-10-31 10:30:02,752 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:30:02,767 - db_helper - INFO - Database connection closed
+2025-10-31 10:31:35,450 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:31:35,466 - db_helper - INFO - Database connection closed
+2025-10-31 10:33:41,304 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:33:41,315 - db_helper - INFO - Database connection closed
+2025-10-31 10:35:12,380 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:35:12,396 - db_helper - INFO - Database connection closed
+2025-10-31 10:41:48,470 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:41:48,482 - db_helper - INFO - Database connection closed
+2025-10-31 10:42:36,148 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:42:36,155 - db_helper - INFO - Database connection closed
+2025-10-31 10:43:44,720 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:43:44,735 - db_helper - INFO - Database connection closed
+2025-10-31 10:44:53,341 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-10-31 10:44:53,359 - db_helper - INFO - Database connection closed
+2025-10-31 10:45:07,335 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 10:45:07,347 - db_helper - INFO - Database connection closed
+2025-10-31 10:45:11,820 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 10:45:11,836 - db_helper - INFO - Database connection closed
+2025-10-31 10:49:19,689 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 10:49:19,693 - db_helper - INFO - Database connection closed
+2025-10-31 10:53:16,089 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 10:53:16,114 - db_helper - INFO - Database connection closed
+2025-10-31 10:53:22,539 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-09
+2025-10-31 10:53:22,552 - db_helper - INFO - Database connection closed
+2025-10-31 10:53:28,014 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-10-31 10:53:28,027 - db_helper - INFO - Database connection closed
+2025-10-31 10:53:39,994 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 10:53:40,008 - db_helper - INFO - Database connection closed
+2025-10-31 10:53:43,044 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 10:53:43,056 - db_helper - INFO - Database connection closed
+2025-10-31 10:54:14,226 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 10:54:14,238 - db_helper - INFO - Database connection closed
+2025-10-31 10:54:19,252 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 10:54:19,268 - db_helper - INFO - Database connection closed
+2025-10-31 10:54:24,255 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 10:54:24,269 - db_helper - INFO - Database connection closed
+2025-10-31 14:11:43,483 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 14:11:43,512 - db_helper - INFO - Database connection closed
+2025-10-31 14:12:01,586 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 14:12:01,594 - db_helper - INFO - Database connection closed
+2025-10-31 14:12:07,454 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 14:12:07,472 - db_helper - INFO - Database connection closed
+2025-10-31 14:12:26,607 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:12:26,621 - db_helper - INFO - Database connection closed
+2025-10-31 14:23:42,005 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:23:42,028 - db_helper - INFO - Database connection closed
+2025-10-31 14:23:53,986 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 14:23:54,021 - db_helper - INFO - Database connection closed
+2025-10-31 14:24:04,482 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-10-31 14:24:04,528 - db_helper - INFO - Database connection closed
+2025-10-31 14:24:17,688 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:24:17,702 - db_helper - INFO - Database connection closed
+2025-10-31 14:24:20,743 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:24:20,795 - db_helper - INFO - Database connection closed
+2025-10-31 14:25:26,124 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:25:26,139 - db_helper - INFO - Database connection closed
+2025-10-31 14:25:37,068 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-28
+2025-10-31 14:25:37,091 - db_helper - INFO - Database connection closed
+2025-10-31 14:25:44,030 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-10-31 14:25:44,066 - db_helper - INFO - Database connection closed
+2025-10-31 14:25:47,510 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:25:47,528 - db_helper - INFO - Database connection closed
+2025-10-31 14:25:52,329 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:25:52,373 - db_helper - INFO - Database connection closed
+2025-10-31 14:26:25,782 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:26:25,810 - db_helper - INFO - Database connection closed
+2025-10-31 14:26:31,119 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-10-31 14:26:31,139 - db_helper - INFO - Database connection closed
+2025-10-31 14:26:35,714 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:26:35,745 - db_helper - INFO - Database connection closed
+2025-10-31 14:26:42,671 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:26:42,707 - db_helper - INFO - Database connection closed
+2025-10-31 14:39:06,625 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:39:06,643 - db_helper - INFO - Database connection closed
+2025-10-31 14:39:17,334 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-10-31 14:39:17,386 - db_helper - INFO - Database connection closed
+2025-10-31 14:39:20,419 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:39:20,454 - db_helper - INFO - Database connection closed
+2025-10-31 14:39:23,654 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:39:23,679 - db_helper - INFO - Database connection closed
+2025-10-31 14:40:08,507 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:40:08,530 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:41,520 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:41,540 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,530 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,561 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,616 - db_helper - INFO - delete_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,637 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,638 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,713 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,715 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,735 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,735 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,756 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,756 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,775 - db_helper - INFO - Database connection closed
+2025-10-31 14:42:44,775 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:42:44,792 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,749 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,765 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,849 - db_helper - INFO - delete_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,915 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,915 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,942 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,942 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,960 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,960 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,971 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,971 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:05,992 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:05,992 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:06,020 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:34,295 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:34,316 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:37,944 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:37,978 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:38,021 - db_helper - INFO - delete_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:38,119 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:38,119 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:38,135 - db_helper - INFO - Database connection closed
+2025-10-31 14:44:38,135 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:44:38,158 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:02,729 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:02,744 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:06,638 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:06,655 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:06,688 - db_helper - INFO - delete_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:06,757 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:06,757 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:06,797 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:06,800 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:06,818 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:09,825 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-10-31 14:45:09,847 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:13,869 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:13,883 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:15,207 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:15,245 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:15,285 - db_helper - INFO - delete_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:15,349 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:15,349 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:15,368 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:15,368 - db_helper - INFO - insert_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:15,388 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:24,107 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:24,131 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,721 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,734 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,768 - db_helper - INFO - delete_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,838 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,838 - db_helper - INFO - insert_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,858 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,858 - db_helper - INFO - insert_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,873 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,873 - db_helper - INFO - insert_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,891 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:25,891 - db_helper - INFO - insert_expenses_for_date called with 2024-08-06
+2025-10-31 14:45:25,905 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:34,036 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-10-31 14:45:34,058 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:37,938 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:37,957 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:41,946 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:41,964 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:41,997 - db_helper - INFO - delete_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:42,067 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:42,067 - db_helper - INFO - insert_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:42,079 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:42,079 - db_helper - INFO - insert_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:42,109 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:42,110 - db_helper - INFO - insert_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:42,127 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:45,962 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-10-31 14:45:45,981 - db_helper - INFO - Database connection closed
+2025-10-31 14:45:48,552 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-10-31 14:45:48,613 - db_helper - INFO - Database connection closed
+2025-11-02 19:04:16,899 - db_helper - INFO - fetch_expenses_for_date called with 2025-10-30
+2025-11-02 19:04:17,022 - db_helper - INFO - Database connection closed
+2025-11-02 19:07:25,601 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 19:07:25,623 - db_helper - INFO - Database connection closed
+2025-11-02 19:07:34,653 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-02 19:07:34,669 - db_helper - INFO - Database connection closed
+2025-11-02 19:07:41,446 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-02 19:07:41,467 - db_helper - INFO - Database connection closed
+2025-11-02 19:28:41,443 - db_helper - INFO - fetch_expenses_summary called between 2025-08-01 and 2025-08-04
+2025-11-02 19:28:41,523 - db_helper - INFO - Database connection closed
+2025-11-02 19:32:25,438 - db_helper - INFO - fetch_expenses_summary called between 2025-08-01 and 2025-08-04
+2025-11-02 19:32:25,511 - db_helper - INFO - Database connection closed
+2025-11-02 19:32:30,306 - db_helper - INFO - fetch_expenses_summary called between 2025-08-01 and 2025-08-04
+2025-11-02 19:32:30,316 - db_helper - INFO - Database connection closed
+2025-11-02 19:33:12,346 - db_helper - INFO - fetch_expenses_summary called between 2025-08-01 and 2025-08-04
+2025-11-02 19:33:12,372 - db_helper - INFO - Database connection closed
+2025-11-02 19:33:32,969 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 19:33:32,981 - db_helper - INFO - Database connection closed
+2025-11-02 19:41:31,190 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 19:41:31,219 - db_helper - INFO - Database connection closed
+2025-11-02 19:53:50,528 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 19:53:50,552 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:28,273 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:07:28,284 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:39,339 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-02 20:07:39,351 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:44,647 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:07:44,667 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:48,563 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-03
+2025-11-02 20:07:48,572 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:52,160 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-11-02 20:07:52,176 - db_helper - INFO - Database connection closed
+2025-11-02 20:07:55,845 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-02 20:07:55,860 - db_helper - INFO - Database connection closed
+2025-11-02 20:10:38,292 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-02 20:10:38,303 - db_helper - INFO - Database connection closed
+2025-11-02 20:15:05,464 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:15:05,468 - db_helper - INFO - Database connection closed
+2025-11-02 20:15:41,600 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:15:41,624 - db_helper - INFO - Database connection closed
+2025-11-02 20:17:07,891 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:17:07,905 - db_helper - INFO - Database connection closed
+2025-11-02 20:18:18,220 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:18:18,232 - db_helper - INFO - Database connection closed
+2025-11-02 20:18:20,856 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:18:20,866 - db_helper - INFO - Database connection closed
+2025-11-02 20:23:53,130 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:23:53,140 - db_helper - INFO - Database connection closed
+2025-11-02 20:23:56,202 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:23:56,209 - db_helper - INFO - Database connection closed
+2025-11-02 20:23:56,420 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:23:56,431 - db_helper - INFO - Database connection closed
+2025-11-02 20:25:15,037 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:25:15,050 - db_helper - INFO - Database connection closed
+2025-11-02 20:25:17,300 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:25:17,306 - db_helper - INFO - Database connection closed
+2025-11-02 20:25:17,381 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:25:17,396 - db_helper - INFO - Database connection closed
+2025-11-02 20:33:04,420 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:33:04,436 - db_helper - INFO - Database connection closed
+2025-11-02 20:33:07,481 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:33:07,504 - db_helper - INFO - Database connection closed
+2025-11-02 20:33:07,553 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:33:07,562 - db_helper - INFO - Database connection closed
+2025-11-02 20:37:20,323 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:37:20,335 - db_helper - INFO - Database connection closed
+2025-11-02 20:37:22,444 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:37:22,457 - db_helper - INFO - Database connection closed
+2025-11-02 20:37:22,515 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:37:22,529 - db_helper - INFO - Database connection closed
+2025-11-02 20:40:41,692 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:40:41,739 - db_helper - INFO - Database connection closed
+2025-11-02 20:40:44,118 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:40:44,133 - db_helper - INFO - Database connection closed
+2025-11-02 20:40:44,181 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:40:44,193 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:01,705 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:44:01,717 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:04,722 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:44:04,733 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:04,774 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:44:04,789 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:25,842 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:44:25,856 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:27,589 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:44:27,604 - db_helper - INFO - Database connection closed
+2025-11-02 20:44:27,691 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:44:27,704 - db_helper - INFO - Database connection closed
+2025-11-02 20:47:21,711 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:47:21,742 - db_helper - INFO - Database connection closed
+2025-11-02 20:47:24,256 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:47:24,310 - db_helper - INFO - Database connection closed
+2025-11-02 20:47:24,680 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:47:24,685 - db_helper - INFO - Database connection closed
+2025-11-02 20:49:39,363 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:49:39,380 - db_helper - INFO - Database connection closed
+2025-11-02 20:49:40,971 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:49:40,987 - db_helper - INFO - Database connection closed
+2025-11-02 20:49:41,030 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:49:41,048 - db_helper - INFO - Database connection closed
+2025-11-02 20:53:10,592 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:53:10,603 - db_helper - INFO - Database connection closed
+2025-11-02 20:53:14,044 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:53:14,057 - db_helper - INFO - Database connection closed
+2025-11-02 20:53:14,114 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:53:14,138 - db_helper - INFO - Database connection closed
+2025-11-02 20:55:20,900 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:55:20,915 - db_helper - INFO - Database connection closed
+2025-11-02 20:55:23,103 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:55:23,116 - db_helper - INFO - Database connection closed
+2025-11-02 20:55:23,160 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:55:23,170 - db_helper - INFO - Database connection closed
+2025-11-02 20:56:16,826 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:56:16,836 - db_helper - INFO - Database connection closed
+2025-11-02 20:56:18,925 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:56:18,942 - db_helper - INFO - Database connection closed
+2025-11-02 20:56:19,015 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:56:19,031 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:13,043 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:57:13,053 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:14,498 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:57:14,522 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:14,567 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:57:14,579 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:50,786 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:57:50,807 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:53,238 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-02 20:57:53,264 - db_helper - INFO - Database connection closed
+2025-11-02 20:57:53,307 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-02 20:57:53,337 - db_helper - INFO - Database connection closed
+2025-11-02 21:01:54,117 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-11-02 21:01:54,127 - db_helper - INFO - Database connection closed
+2025-11-02 21:02:01,050 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-11-02 21:02:01,063 - db_helper - INFO - Database connection closed
+2025-11-02 21:02:03,706 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-11-02 21:02:03,717 - db_helper - INFO - Database connection closed
+2025-11-02 21:02:03,789 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-31
+2025-11-02 21:02:03,800 - db_helper - INFO - Database connection closed
+2025-11-03 11:17:18,835 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 11:17:18,884 - db_helper - INFO - Database connection closed
+2025-11-03 11:18:56,669 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 11:18:56,691 - db_helper - INFO - Database connection closed
+2025-11-03 11:19:31,145 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:19:31,163 - db_helper - INFO - Database connection closed
+2025-11-03 11:22:23,173 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:22:23,204 - db_helper - INFO - Database connection closed
+2025-11-03 11:22:26,351 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:22:26,367 - db_helper - INFO - Database connection closed
+2025-11-03 11:22:26,501 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:22:26,536 - db_helper - INFO - Database connection closed
+2025-11-03 11:30:29,999 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:30:30,061 - db_helper - INFO - Database connection closed
+2025-11-03 11:30:47,012 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:30:47,037 - db_helper - INFO - Database connection closed
+2025-11-03 11:33:42,914 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:33:42,930 - db_helper - INFO - Database connection closed
+2025-11-03 11:33:48,200 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:33:48,216 - db_helper - INFO - Database connection closed
+2025-11-03 11:36:16,194 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:36:16,213 - db_helper - INFO - Database connection closed
+2025-11-03 11:36:40,195 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:36:40,209 - db_helper - INFO - Database connection closed
+2025-11-03 11:36:57,061 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:36:57,082 - db_helper - INFO - Database connection closed
+2025-11-03 11:36:59,540 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:36:59,560 - db_helper - INFO - Database connection closed
+2025-11-03 11:38:58,598 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-04
+2025-11-03 11:38:58,618 - db_helper - INFO - Database connection closed
+2025-11-03 11:39:04,833 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:39:04,855 - db_helper - INFO - Database connection closed
+2025-11-03 11:39:08,765 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:39:08,782 - db_helper - INFO - Database connection closed
+2025-11-03 11:39:34,282 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:39:34,303 - db_helper - INFO - Database connection closed
+2025-11-03 11:39:36,566 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:39:36,594 - db_helper - INFO - Database connection closed
+2025-11-03 11:39:36,713 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:39:36,733 - db_helper - INFO - Database connection closed
+2025-11-03 11:40:18,411 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:40:18,430 - db_helper - INFO - Database connection closed
+2025-11-03 11:40:20,978 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 11:40:20,998 - db_helper - INFO - Database connection closed
+2025-11-03 11:40:21,068 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 11:40:21,102 - db_helper - INFO - Database connection closed
+2025-11-03 11:56:40,788 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 11:56:40,832 - db_helper - INFO - Database connection closed
+2025-11-03 11:56:46,309 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 11:56:46,324 - db_helper - INFO - Database connection closed
+2025-11-03 11:56:49,851 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 11:56:49,863 - db_helper - INFO - Database connection closed
+2025-11-03 11:58:37,425 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 11:58:37,446 - db_helper - INFO - Database connection closed
+2025-11-03 12:02:03,192 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:02:03,249 - db_helper - INFO - Database connection closed
+2025-11-03 12:03:15,729 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:03:15,809 - db_helper - INFO - Database connection closed
+2025-11-03 12:04:48,701 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:04:48,772 - db_helper - INFO - Database connection closed
+2025-11-03 12:07:33,038 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:07:33,107 - db_helper - INFO - Database connection closed
+2025-11-03 12:07:42,017 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:07:42,069 - db_helper - INFO - Database connection closed
+2025-11-03 12:08:30,580 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:08:30,652 - db_helper - INFO - Database connection closed
+2025-11-03 12:14:18,490 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:14:18,560 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:14:18,561 - db_helper - INFO - Database connection closed
+2025-11-03 12:16:09,348 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:16:09,408 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:16:09,409 - db_helper - INFO - Database connection closed
+2025-11-03 12:25:03,249 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:25:03,261 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:25:03,261 - db_helper - INFO - Database connection closed
+2025-11-03 12:25:11,217 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:25:11,231 - db_helper - INFO - Database connection closed
+2025-11-03 12:25:37,940 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:25:37,963 - db_helper - INFO - Database connection closed
+2025-11-03 12:25:40,949 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:25:40,968 - db_helper - INFO - Database connection closed
+2025-11-03 12:26:41,200 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:26:41,214 - db_helper - INFO - Database connection closed
+2025-11-03 12:26:43,603 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:26:43,612 - db_helper - INFO - Database connection closed
+2025-11-03 12:27:07,589 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:27:07,604 - db_helper - INFO - Database connection closed
+2025-11-03 12:27:09,770 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:27:09,786 - db_helper - INFO - Database connection closed
+2025-11-03 12:28:20,611 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:28:20,627 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:28:20,629 - db_helper - INFO - Database connection closed
+2025-11-03 12:28:26,547 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:28:26,564 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:28:26,564 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:22,074 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:29:22,100 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:24,361 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:29:24,378 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:24,726 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:29:24,879 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:29:24,879 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:54,430 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:29:54,445 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:56,442 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:29:56,463 - db_helper - INFO - Database connection closed
+2025-11-03 12:29:56,569 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:29:56,586 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:29:56,588 - db_helper - INFO - Database connection closed
+2025-11-03 12:30:53,202 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:30:53,220 - db_helper - INFO - Database connection closed
+2025-11-03 12:30:55,335 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:30:55,350 - db_helper - INFO - Database connection closed
+2025-11-03 12:30:55,489 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:30:55,509 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:30:55,509 - db_helper - INFO - Database connection closed
+2025-11-03 12:31:24,538 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:31:24,554 - db_helper - INFO - Database connection closed
+2025-11-03 12:31:26,553 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:31:26,567 - db_helper - INFO - Database connection closed
+2025-11-03 12:31:26,666 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:31:26,684 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:31:26,685 - db_helper - INFO - Database connection closed
+2025-11-03 12:33:18,913 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-11-03 12:33:18,932 - db_helper - INFO - Database connection closed
+2025-11-03 12:33:24,534 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:33:24,547 - db_helper - INFO - Database connection closed
+2025-11-03 12:33:24,641 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:33:24,659 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:33:24,659 - db_helper - INFO - Database connection closed
+2025-11-03 12:38:49,779 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:38:49,790 - db_helper - INFO - Database connection closed
+2025-11-03 12:38:53,407 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:38:53,417 - db_helper - INFO - Database connection closed
+2025-11-03 12:38:53,469 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:38:53,477 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:38:53,478 - db_helper - INFO - Database connection closed
+2025-11-03 12:45:53,063 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:45:53,074 - db_helper - INFO - Database connection closed
+2025-11-03 12:45:55,126 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:45:55,139 - db_helper - INFO - Database connection closed
+2025-11-03 12:45:55,170 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:45:55,188 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:45:55,188 - db_helper - INFO - Database connection closed
+2025-11-03 12:46:41,283 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:46:41,283 - db_helper - INFO - Database connection closed
+2025-11-03 12:46:42,861 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:46:42,876 - db_helper - INFO - Database connection closed
+2025-11-03 12:46:42,938 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:46:42,956 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:46:42,956 - db_helper - INFO - Database connection closed
+2025-11-03 12:53:02,798 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:53:02,813 - db_helper - INFO - Database connection closed
+2025-11-03 12:53:05,103 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:53:05,119 - db_helper - INFO - Database connection closed
+2025-11-03 12:53:05,195 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:53:05,210 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:53:05,210 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:02,531 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:56:02,546 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:04,485 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:56:04,492 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:04,571 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:56:04,580 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:56:04,580 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:54,908 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:56:54,920 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:56,991 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 12:56:56,999 - db_helper - INFO - Database connection closed
+2025-11-03 12:56:57,049 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 12:56:57,069 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 12:56:57,069 - db_helper - INFO - Database connection closed
+2025-11-03 13:01:23,320 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:01:23,340 - db_helper - INFO - Database connection closed
+2025-11-03 13:01:25,596 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:01:25,605 - db_helper - INFO - Database connection closed
+2025-11-03 13:01:25,656 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:01:25,669 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 13:01:25,670 - db_helper - INFO - Database connection closed
+2025-11-03 13:02:28,157 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:02:28,171 - db_helper - INFO - Database connection closed
+2025-11-03 13:02:30,003 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:02:30,016 - db_helper - INFO - Database connection closed
+2025-11-03 13:02:30,064 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:02:30,073 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 13:02:30,073 - db_helper - INFO - Database connection closed
+2025-11-03 13:06:01,304 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:06:01,321 - db_helper - INFO - Database connection closed
+2025-11-03 13:06:03,252 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:06:03,264 - db_helper - INFO - Database connection closed
+2025-11-03 13:06:03,297 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:06:03,314 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}]
+2025-11-03 13:06:03,314 - db_helper - INFO - Database connection closed
+2025-11-03 13:10:53,328 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:10:53,343 - db_helper - INFO - Database connection closed
+2025-11-03 13:10:53,417 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:10:53,429 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:10:53,429 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:32,391 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:11:32,401 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:34,262 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:11:34,279 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:34,349 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:11:34,365 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:11:34,365 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:47,670 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:11:47,688 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:47,744 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 13:11:47,757 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:54,086 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:11:54,097 - db_helper - INFO - Database connection closed
+2025-11-03 13:11:54,140 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:11:54,152 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:11:54,152 - db_helper - INFO - Database connection closed
+2025-11-03 13:12:18,551 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:12:18,563 - db_helper - INFO - Database connection closed
+2025-11-03 13:12:20,583 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:12:20,594 - db_helper - INFO - Database connection closed
+2025-11-03 13:12:20,650 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:12:20,659 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:12:20,659 - db_helper - INFO - Database connection closed
+2025-11-03 13:13:23,385 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-11-03 13:13:23,395 - db_helper - INFO - Database connection closed
+2025-11-03 13:13:23,437 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 13:13:23,455 - db_helper - INFO - Database connection closed
+2025-11-03 13:14:40,502 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:14:40,512 - db_helper - INFO - Database connection closed
+2025-11-03 13:14:41,743 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:14:41,753 - db_helper - INFO - Database connection closed
+2025-11-03 13:14:41,792 - db_helper - INFO - delete_expenses_for_date called with 2024-08-15
+2025-11-03 13:14:41,817 - db_helper - INFO - Database connection closed
+2025-11-03 13:14:41,817 - db_helper - INFO - insert_expenses_for_date called with 2024-08-15
+2025-11-03 13:14:41,837 - db_helper - INFO - Database connection closed
+2025-11-03 13:15:43,142 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:15:43,153 - db_helper - INFO - Database connection closed
+2025-11-03 13:15:43,205 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 13:15:43,221 - db_helper - INFO - Database connection closed
+2025-11-03 13:16:30,415 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:16:30,424 - db_helper - INFO - Database connection closed
+2025-11-03 13:16:30,440 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:16:30,440 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:16:30,440 - db_helper - INFO - Database connection closed
+2025-11-03 13:28:02,860 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:28:02,878 - db_helper - INFO - Database connection closed
+2025-11-03 13:28:03,025 - db_helper - INFO - fetch_expenses_summary called between 2024-08-01 and 2024-08-04
+2025-11-03 13:28:03,048 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:46,913 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:29:46,939 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:46,986 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:29:46,996 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:29:46,996 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:52,482 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:29:52,494 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:52,560 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:29:52,569 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:29:52,571 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:53,865 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:29:53,883 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:53,938 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:29:53,953 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:29:53,953 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:57,331 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:29:57,338 - db_helper - INFO - Database connection closed
+2025-11-03 13:29:57,416 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:29:57,434 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:29:57,434 - db_helper - INFO - Database connection closed
+2025-11-03 13:30:27,330 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-11-03 13:30:27,368 - db_helper - INFO - Database connection closed
+2025-11-03 13:30:27,426 - db_helper - INFO - fetch_expenses_summary monthwise
+2025-11-03 13:30:27,442 - db_helper - INFO - expenses: [{'expense_month': '2024-08', 'amount': 5340.0}, {'expense_month': '2024-09', 'amount': 4790.0}, {'expense_month': '2025-10', 'amount': 120.0}, {'expense_month': '2025-07', 'amount': 2000.0}]
+2025-11-03 13:30:27,442 - db_helper - INFO - Database connection closed
